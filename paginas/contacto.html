@@ -9,6 +9,7 @@
 <body>
     <header>
         <h1>Llefià Music Fest</h1>
+        <p>Solicita información o entradas</p>
         <nav>
             <a href="../index.html">Inicio</a>
             <a href="cartel.html">Cartel</a>
@@ -16,5 +17,31 @@
             <a href="contacto.html">Contacto</a>
         </nav>
     </header>
+    <main class="contacto">
+        <h2>Entradas y contacto</h2>
+        <form action="get">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" name="nombre" placeholder="Escribe tu nombre">
+            <label for="email">Correo electrónico</label>
+            <input type="text" name="email" placeholder="tucorreo@ejemplo.com">
+            <label for="Tipo-de-entrada">Tipo de entrada</label>
+            <select name="Tipo-de-entrada" id="tipo-de-entrada">
+                <option value="pase-1-dia">Pase 1 dia</option>
+                <option value="pase-3-dias">Pase 3 dias</option>
+                <option value="entrada-vip">Entrada VIP</option>
+            </select>
+            <p>¿Quieres recibir el boletín del festival?</p>
+            <input type="radio" value="Sí, quiero novedades y playlists">
+            <input type="radio" value="No, prefiero no recibir correos">
+            <label for="mensaje">Mensaje:</label>
+            <textarea name="mensaje" id="mensaje"></textarea>
+            <input type="text" name="" id="">
+            <input type="submit" name="submit" id="submit">
+            <input type="checkbox" name="acepto" id="acepto" value="Acepto la política de privacidad">
+        </form>
+    </main>
+    <footer>
+        <p>© 2025 - Llefià Music Fest</p>
+    </footer>
 </body>
 </html>
